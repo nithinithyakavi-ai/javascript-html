@@ -1,0 +1,13 @@
+#main-heading{
+  color:plum;
+  font-family: Franklin Gothic Medium;
+}
+#button1{
+  padding: 10px;
+  margin: 20px;
+  border-color: aqua;
+  border-radius: 20px;
+  background-color:plum;
+  border-bottom: 20px;
+  border-width: 5px;
+}
