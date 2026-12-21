@@ -1,4 +1,4 @@
-function change(){
+/*function change(){
 	var head=document.getElementById("main-heading");
 	console.log("button Clicked");
 	if(head.textContent=="Cloud Computing"){
@@ -12,7 +12,7 @@ function change(){
 		head.style.fontFamily="Dancing Script";
 	}
 
-}
+}*/
 function change(){
 	var input=document.getElementById("user input");
 	var list=document.getElementById("Name List");
