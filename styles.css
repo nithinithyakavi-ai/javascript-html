@@ -20,3 +20,23 @@
   border-bottom: 20px;
   border-width: 5px;
 }
+#button4{
+  
+  padding: 10px;
+  margin: 20px;
+  border-color: aqua;
+  border-radius: 20px;
+  background-color:plum;
+  border-bottom: 20px;
+  border-width: 5px;
+}
+#button5{
+ padding: 10px;
+  margin: 20px;
+  border-color: black;
+  border-radius: 20px;
+  background-color:dimgrey;
+  border-bottom: 20px;
+  border-width: 5px;
+} 
+}
