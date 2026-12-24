@@ -12,7 +12,7 @@
 		head.style.fontFamily="Dancing Script";
 	}
 
-}*/
+}
 function change(){
 	var input=document.getElementById("user input");
 	var list=document.getElementById("Name List");
@@ -20,7 +20,7 @@ function change(){
 	item.textContent=input.value;
 	list.append(item);
 	input.value="";
-	}
+	}*/
   let zoom = 1;
 
         function zoomIn() {
