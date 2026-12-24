@@ -14,28 +14,28 @@
 #button2{
   padding: 10px;
   margin: 20px;
-  border-color: lavendar;
+  border-color: grey;
   border-radius: 20px;
-  background-color:green;
+  background-color:grey;
   border-bottom: 20px;
   border-width: 5px;
 }
-#button3{
+#btn3{
   
   padding: 10px;
   margin: 20px;
-  border-color: aqua;
+  border-color: palevioletred;
   border-radius: 20px;
-  background-color:plum;
+  background-color:lightgoldenrodyellow;
   border-bottom: 20px;
   border-width: 5px;
 }
-#button4{
+#btn4{
  padding: 10px;
   margin: 20px;
-  border-color: black;
+  border-color: palevioletred;
   border-radius: 20px;
-  background-color:dimgrey;
+  background-color:lightgoldenrodyellow;
   border-bottom: 20px;
   border-width: 5px;
 } 
