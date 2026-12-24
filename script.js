@@ -21,23 +21,20 @@ function change(){
 	list.append(item);
 	input.value="";
 	}
-function change(){
- let zoom = 2;
+  let zoom = 1;
 
         function zoomIn() {
-            zoom += 0.3;
-            document.getElementById("cartoon")
-                .style.transform = "scale(" + zoom + ")";
+            zoom += 0.2;
+            document.getElementById("image2")
+			.style.transform =
+                "scale(" + zoom + ")";
         }
 
         function zoomOut() {
-            if (zoom > 0.4) {
-                zoom -= 0.3;
+            if (zoom > 0.2) {
+                zoom -= 0.2;
             }
 
-            document.getElementById("cartoon")
-                .style.transform = "scale(" - zoom - ")";
-        }
-		document.getElementById("button3").addEventListener("click",zoomIn);
-        document.getElementById("button4").addEventListener("click",zoomout);
-}
+            document.getElementById("image2").style.transform =
+                "scale(" + zoom + ")";
+		}
